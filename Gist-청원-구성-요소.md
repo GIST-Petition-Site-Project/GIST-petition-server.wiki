@@ -17,7 +17,7 @@ https://www.gist-petition.com/guide 참고
 청원 승인/반려/답변.
 회원 관리. (매니저 승격 등)
 
-## Backend 
+## Backend
 api.gist-petition.com
 
 ## QnA
